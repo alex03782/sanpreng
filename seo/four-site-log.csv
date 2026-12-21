@@ -1,5 +1,5 @@
 date,site,home_status,home_ms,deep_status,gsc_clicks_7d,gsc_impr_7d,gsc_ctr_7d,gsc_pos_7d,indexed,not_indexed,top_issue,indexing_requested
-2026-12-21,molrack.com,,,ok,,,,,,,"Checker could not reach home page or /healthz (Chrome offline; network blocked); a /product/ page loaded fine via fallback fetch, so database is working",0
-2026-12-21,sanstandards.com,,,,,,,,,,"Not checked: Chrome offline and fallback fetch blocked",0
-2026-12-21,myfintown.com,,,ok,,,,,,,"Only /tools/nre-nro-fd-calculator.html checked (loads; header date showed Sun 20 Dec 2026); home and articles not reachable from checker",0
-2026-12-21,sanpreng.com,,,,,,,,,,"Not checked: Chrome offline and fallback fetch blocked",0
+2026-12-21,molrack.com,200,560,200,5,753,0.7%,18.5,14100,9860,"Server error (5xx) 3,611 pages (was 3,569; validation running); sitemap.xml status Couldn't fetch, last read 6 Dec",0
+2026-12-21,sanstandards.com,200,18,200,1,146,0.7%,33,177,3970,"Discovered - currently not indexed 3,912; sitemap read 20 Dec OK (40,259 URLs found)",2
+2026-12-21,myfintown.com,200,22,200,2,2420,0.1%,38.8,586,47,"Impressions down 60% vs previous 7 days (mortgage calculator 1,003 -> 247); news-sitemap.xml has 1 error; no new articles since 28 Nov",0
+2026-12-21,sanpreng.com,200,55,200,0,90,0%,48.4,16,5,"No clicks; all 16 pages indexed; needs outside links",0
