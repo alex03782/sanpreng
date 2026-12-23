@@ -7,3 +7,7 @@ date,site,home_status,home_ms,deep_status,gsc_clicks_7d,gsc_impr_7d,gsc_ctr_7d,g
 2026-12-22,sanstandards.com,200,32,200,1,103,1%,13.2,177,3970,"Discovered - currently not indexed 3,912; first nitrosamine page (N-nitroso-metoprolol) now on Google",5
 2026-12-22,myfintown.com,200,235,200,2,2690,0.1%,33.1,586,47,"'stock market today' 1,040 impressions at position 5.2 but 0 clicks (markets.html); no new articles since 28 Nov",0
 2026-12-22,sanpreng.com,200,25,200,0,77,0%,40.9,16,5,"No clicks; impressions down 36% vs previous 7 days; all 16 pages indexed",0
+2026-12-23,molrack.com,,,200,,,,,,,"Chrome offline: no Search Console/Render check; shell blocked, home and /healthz not fetched; product page loaded OK via WebFetch",0
+2026-12-23,sanstandards.com,,,,,,,,,,"Chrome offline and site not reachable from this session (no search hits to fetch); status unknown",0
+2026-12-23,myfintown.com,,,,,,,,,,"Chrome offline; tools/nre-nro-fd-calculator.html loaded OK, header date Tuesday 22 December 2026 at ~09:30 IST",0
+2026-12-23,sanpreng.com,200,,,,,,,,,"Chrome offline: no Search Console data; home page loaded OK via WebFetch",0
